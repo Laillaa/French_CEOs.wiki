@@ -2,7 +2,7 @@
 
 # Questions de recherche
 
-* Origines
+* Origines (born rich or not, big city or plutot petite ville/village)
 * Parcours/formations
 * Activités
 * Appartenances à des groupes ou organismes
